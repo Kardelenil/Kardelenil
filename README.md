@@ -19,7 +19,6 @@ I am a 3rd-year **Computer Engineering** student at Istanbul Arel University. I 
 
 ### 📫 How to reach me
 - **LinkedIn:** [linkedin.com/in/kardelen-yaren-ilhan](https://www.linkedin.com)
-- **Email:** Your university or personal email address here
-
+- **Email:** kardelenyarenilhan@gmail.com
 ---
 *“The best way to predict the future is to invent it.”*
