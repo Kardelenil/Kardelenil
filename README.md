@@ -1,6 +1,6 @@
 # Hi there, I'm Kardelen Yaren İlhan! 👋
 
-I am a 3rd-year **Computer Engineering** student at Istanbul Arel University. I am passionate about software development, database management, and digital signal processing.
+I am a 4rd-year **Computer Engineering** student at Istanbul Arel University. I am passionate about software development, database management, and digital signal processing.
 
 ### 🛠️ Skills & Technologies
 - **Programming Languages:** C, C++, Java, Python
